@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Commercial Banking",
+  "description": "Enterprise commercial banking and treasury management platform backed by PostgreSQL SQL with Java Spring Boot and JDBC architecture blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
